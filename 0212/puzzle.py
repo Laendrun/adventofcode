@@ -65,8 +65,7 @@ reorganized = ''
 
 if program == '':
   with open("./input.txt", "r") as f:
-    for line in f:
-      program = line
+    program = f.read()
 
 counts = Counter(list(program))
 
